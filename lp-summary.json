@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "fetchedAt": "2026-12-20T02:54:14.713Z",
+    "fetchedAt": "2026-12-20T13:56:54.663Z",
     "programId": "darkr3FB87qAZmgLwKov6Hk9Yiah5UT4rUYu8Zhthw1"
   },
   "overall": {
     "totalLPs": 22,
-    "totalTVL": 1162.8840430146704,
-    "averageDeposit": 52.858365591575925,
+    "totalTVL": 1166.691760209987,
+    "averageDeposit": 53.0314436459085,
     "activePools": 6,
     "totalPools": 8
   },
@@ -14,26 +14,26 @@
     {
       "poolAddress": "2FwaRpni7rhHMQpfihTjpZ5SadwpnTNZzEBSzMPgVSTd",
       "poolName": "SOL/USDC",
-      "tvl": 684.43513,
+      "tvl": 690.16072,
       "lpMint": "8N5Htm73Lx2CcyKp7zQfDmyNSM6gtEm6dXPfyAszLzRp",
       "lpSupply": "1309558446",
       "lpCount": 10,
-      "averageDeposit": 68.443513,
+      "averageDeposit": 69.016072,
       "tokens": [
         {
           "symbol": "SOL",
-          "amount": 5.718986458
+          "amount": 5.671999092
         },
         {
           "symbol": "USDC",
-          "amount": 342.217565
+          "amount": 345.08036
         }
       ]
     },
     {
       "poolAddress": "2W28tZr2Qwy2PqnesqUzbxB2S4E7BTisoJTjAhtVamxB",
       "poolName": "SOL/USDT",
-      "tvl": 0.05372914812777023,
+      "tvl": 0.05378534254657035,
       "lpMint": "4YBcDr36WSE9m8FPgzW9NubuAz1sso4e4CVSDDAqwCFL",
       "lpSupply": "0",
       "lpCount": 0,
@@ -52,26 +52,26 @@
     {
       "poolAddress": "4QFDY2LCRF5Kqyfp78V86TjLfYK4kcmn4A3XbEH1TfRn",
       "poolName": "Fartcoin/USDC",
-      "tvl": 476.395224,
+      "tvl": 474.477294,
       "lpMint": "CymR8PwAEGo3jVVptKCQrxtc5NrNadeZY2XmJKP2e2so",
       "lpSupply": "887464101",
       "lpCount": 10,
-      "averageDeposit": 47.6395224,
+      "averageDeposit": 47.4477294,
       "tokens": [
         {
           "symbol": "Fartcoin",
-          "amount": 3452.886784
+          "amount": 3467.252444
         },
         {
           "symbol": "USDC",
-          "amount": 238.197612
+          "amount": 237.238647
         }
       ]
     },
     {
       "poolAddress": "8uoNm92uoZcqC5138ugGnZNNU9aF1obuqRysydZvJHQF",
       "poolName": "SOL/GOR",
-      "tvl": 0.00005600916232139817,
+      "tvl": 0.000056945569228945146,
       "lpMint": "BN58EoGG3CQDpViwarxypSNzkWJzvdqywtQqe8YJ5Tru",
       "lpSupply": "0",
       "lpCount": 0,
@@ -100,7 +100,7 @@
     {
       "poolAddress": "FJr3uKM3cSBJCWrGFvF5Yrx1HxDEHAoNAfqm2gaqP8of",
       "poolName": "GOR/USDC",
-      "tvl": 0.00010385738032516517,
+      "tvl": 0.00010392187115901826,
       "lpMint": "AEegeX6NSHr9oiwEYG96Ni1qjQNxagdUZQPdREMfD66q",
       "lpSupply": "0",
       "lpCount": 0,
