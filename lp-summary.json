@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "fetchedAt": "2026-12-27T03:31:52.742Z",
+    "fetchedAt": "2026-12-27T14:57:27.256Z",
     "programId": "darkr3FB87qAZmgLwKov6Hk9Yiah5UT4rUYu8Zhthw1"
   },
   "overall": {
     "totalLPs": 22,
-    "totalTVL": 1156.7468287550707,
-    "averageDeposit": 52.57940130704867,
+    "totalTVL": 1158.9660647550706,
+    "averageDeposit": 52.68027567068503,
     "activePools": 6,
     "totalPools": 8
   },
@@ -52,19 +52,19 @@
     {
       "poolAddress": "4QFDY2LCRF5Kqyfp78V86TjLfYK4kcmn4A3XbEH1TfRn",
       "poolName": "Fartcoin/USDC",
-      "tvl": 468.53342,
+      "tvl": 470.752656,
       "lpMint": "CymR8PwAEGo3jVVptKCQrxtc5NrNadeZY2XmJKP2e2so",
       "lpSupply": "887464101",
       "lpCount": 10,
-      "averageDeposit": 46.853342,
+      "averageDeposit": 47.0752656,
       "tokens": [
         {
           "symbol": "Fartcoin",
-          "amount": 3516.461436
+          "amount": 3499.753684
         },
         {
           "symbol": "USDC",
-          "amount": 234.26671
+          "amount": 235.376328
         }
       ]
     },
